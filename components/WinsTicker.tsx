@@ -10,13 +10,13 @@ export function WinsTicker() {
   const doubled = [...mockWinFeed, ...mockWinFeed];
 
   return (
-    <div className="relative overflow-hidden border-b border-rh-border bg-rh-bg-raised py-2">
-      <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-12 bg-gradient-to-r from-rh-bg-raised to-transparent" />
-      <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-12 bg-gradient-to-l from-rh-bg-raised to-transparent" />
+    <div className="relative overflow-hidden border-b border-rh-border bg-[#070b14] py-2.5">
+      <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-12 bg-gradient-to-r from-[#070b14] to-transparent" />
+      <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-12 bg-gradient-to-l from-[#070b14] to-transparent" />
       <div className="flex whitespace-nowrap animate-rh-marquee font-mono text-xs text-rh-text-muted">
         {doubled.map((w, i) => (
           <span key={`${w.id}-${i}`} className="mx-8 inline-flex items-center gap-2">
-            <span className="text-rh-accent">{w.user}</span>
+            <span className="text-fb-neon">{w.user}</span>
             <span>
               won {w.amountUsd.toLocaleString(undefined, { style: "currency", currency: "USD" })}{" "}
               on

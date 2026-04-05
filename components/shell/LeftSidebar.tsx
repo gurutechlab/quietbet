@@ -7,6 +7,7 @@ import type { EventCategory } from "@/lib/contracts/types";
 
 const universal = [
   { href: "/", label: "Home", icon: "⌂" },
+  { href: "/events", label: "Events", icon: "◉" },
   { href: "/search", label: "Search", icon: "⌕" },
   { href: "/wallet", label: "Wallet", icon: "◈" },
   { href: "/vip", label: "VIP Progress", icon: "★" },
@@ -69,7 +70,9 @@ function LeftSidebarContent() {
               active={
                 item.href === "/"
                   ? pathname === "/"
-                  : pathname.startsWith(item.href)
+                  : item.href === "/events"
+                    ? pathname.startsWith("/events")
+                    : pathname.startsWith(item.href)
               }
             />
           ))}

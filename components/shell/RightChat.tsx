@@ -119,7 +119,7 @@ export function RightChat() {
     <aside className="flex h-full w-[320px] shrink-0 flex-col border-l border-rh-border bg-rh-bg-raised">
       <div className="border-b border-rh-border px-3 py-2">
         <p className="text-xs font-semibold uppercase tracking-wider text-rh-text-muted">
-          Global chat
+          Fastbet · Global chat
         </p>
         <p className="text-[11px] text-rh-text-muted">Mock real-time · tips $0.10–$5.00</p>
       </div>
